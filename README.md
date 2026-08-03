@@ -3,7 +3,7 @@
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0) [![Run STARS Submission Checks](https://github.com/STARS-Design-Track-2025/nebula-iii/actions/workflows/stars_submission_checks.yml/badge.svg)](https://github.com/STARS-Design-Track-2025/nebula-iii/actions/workflows/stars_submission_checks.yml) [![UPRJ_CI](https://github.com/efabless/caravel_project_example/actions/workflows/user_project_ci.yml/badge.svg)](https://github.com/efabless/caravel_project_example/actions/workflows/user_project_ci.yml) [![Caravel Build](https://github.com/efabless/caravel_project_example/actions/workflows/caravel_build.yml/badge.svg)](https://github.com/efabless/caravel_project_example/actions/workflows/caravel_build.yml)
 
-## GitHub Actions are broken for now
+## GitHub Actions are TODO
 
 | :exclamation: Important Note            |
 |-----------------------------------------|
@@ -18,7 +18,7 @@ Refer to the following [readthedocs](https://caravel-sim-infrastructure.readthed
 
 ## Getting Started (For Mentors)
 
-This repository should contain all of the instructions, base files, and scripts for an `librelane` Caravel project.  
+This repository should contain all of the instructions, base files, and scripts for a `librelane` Caravel project.  
 Have the students follow the [Getting Started (For Students)](https://github.com/STARS-Design-Track-2025/nebula-iii?tab=readme-ov-file#getting-started-for-students) section below and approve pull requests ONLY when the 
 team is completely done AND has passed all of the GitHub actions checks. The major requirements are that teams have a successful 
 testbench that PROGRAMMATICALLY tests their designs and that they pass some of the formatting checks. If you (PMs) 
@@ -28,7 +28,7 @@ have had multiple teams' test benches pass before with their entire design comme
 
 ## Getting Started (For Students)
 
-1. [**CAUTION:** Only 1 person in your team should complete this step!] Create a fork of this repository. Call your fork `nebula-iii-team-##`, where ## is your 2-digit team number in decimal, and make sure it is owned by the **STARS-Design-Track-2025** organization. If you don't know how to create a fork or what your team number is, ask your peer mentor.
+1. [**CAUTION:** Only 1 person in your team should complete this step!] Create a fork of this repository. Call your fork `nebula-v-team-##`, where ## is your 2-digit team number in decimal, ~~and make sure it is owned by the **STARS-Design-Track-2025** organization~~. If you don't know how to create a fork or what your team number is, ask your peer mentor.
 
 2. Within your Purdue ECN career account, open a terminal and clone your fork repository. If you have any issues doing this, you may need to create and set up SSH keys. If needed, ask your peer mentor for help.
 
