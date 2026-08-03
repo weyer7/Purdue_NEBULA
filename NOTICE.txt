@@ -1,4 +1,4 @@
-Portions of this project, Copyright 2025 Purdue University
+Portions of this project, Copyright 2026 Purdue University
 
 This product includes code developed at Purdue University (https://www.purdue.edu)
 and Umbralogic Technologies LLC - ChipFoundry (https://chipfoundry.io); the latter
